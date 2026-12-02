@@ -84,4 +84,18 @@ const kinds = items.map((i) => i.kind);
 assert.deepEqual(kinds.slice(0, 3), ['late', 'late', 'money']);
 assert.match(items[0].text, /isn’t confirmed at (Lincoln Park field 3|Westside Y) \((Soccer|Swim), started 4:30pm\)/);
 assert.ok(kinds.includes('reply'));
+
+// Close to the monthly budget: the brief says so at 90% (where the Money meter turns hot), and when over.
+const now = at('2026-11-20T18:00:00Z');
+const paid = (kidId, amountCents, kind = 'payment') => ({kidId, kind, status: 'paid', amountCents, category: 'Food', paidAt: at('2026-11-12T18:00:00Z')});
+const budgetFamily = {...family, kids: [{...kids[0], monthlyBudget: 15000}, {...kids[1], monthlyBudget: 4000}]};
+const bi = (money) => ruleBrief({family: budgetFamily, money, now}).filter((i) => i.kind === 'budget');
+assert.deepEqual(bi([paid('maya', 13000), paid('leo', 3000)]), [], '87% and 75%: nothing yet');
+assert.deepEqual(bi([paid('maya', 13500)]).map((i) => i.text), ['Maya has spent $135.00 of this month’s $150.00 budget ($15.00 left).']);
+assert.deepEqual(bi([paid('maya', 13500)])[0].action, {type: 'money'});
+assert.deepEqual(bi([paid('leo', 4500)]).map((i) => i.text), ['Leo is $5.00 over this month’s $40.00 budget.']);
+assert.deepEqual(bi([paid('maya', 9000, 'topup'), paid('maya', 9000, 'allowance')]), [], 'top-ups and allowances are not spending');
+assert.deepEqual(bi([{...paid('maya', 14000), paidAt: at('2026-10-30T18:00:00Z')}]), [], 'last month does not count');
+assert.deepEqual(bi([{kidId: 'maya', kind: 'request', status: 'pending', amountCents: 14000, category: 'Food', id: 'r9'}]), [], 'waiting requests are not spent');
+assert.deepEqual(ruleBrief({family, money: [paid('maya', 99999)], now}).filter((i) => i.kind === 'budget'), [], 'no budget, no item');
 console.log('ics + schedule: all tests passed');

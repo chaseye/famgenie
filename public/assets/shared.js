@@ -292,6 +292,15 @@ export function ruleBrief({family, signals = [], events = [], money = [], messag
   for (const r of money.filter((m) => m.kind === 'request' && m.status === 'pending')) {
     items.push({p: 2, kind: 'money', kidId: r.kidId, text: `${kidName(r.kidId)} asked for ${fmtMoney(r.amountCents)}${r.payee ? ' to ' + r.payee : ''} (${r.category}).`, action: {type: 'pay', id: r.id}});
   }
+  // Close to or over the monthly budget (90%+, the point where the Money meter turns hot). Needs this month's paid entries in `money`.
+  const spend = tally(money, family.kids, monthKey(now, tz), tz);
+  for (const k of family.kids) {
+    const t = spend[k.id];
+    if (!t?.budget || Math.round(t.spent / t.budget * 100) < 90) continue;
+    items.push({p: 5, kind: 'budget', kidId: k.id, action: {type: 'money'}, text: t.left < 0
+      ? `${k.name} is ${fmtMoney(-t.left)} over this month’s ${fmtMoney(t.budget)} budget.`
+      : `${k.name} has spent ${fmtMoney(t.spent)} of this month’s ${fmtMoney(t.budget)} budget (${fmtMoney(t.left)} left).`});
+  }
   const dayEnd = now + 36 * 3600e3;
   for (const c of findConflicts(events, family.kids, now, dayEnd).slice(0, 2)) {
     items.push({p: 2, kind: 'conflict', text: `${kidName(c.a.kidIds[0])}’s ${c.a.title} and ${kidName(c.b.kidIds[0])}’s ${c.b.title} overlap ${sameDay(c.at, now, tz) ? 'today' : 'tomorrow'} at ${clock(c.at, tz)}, in different places. Who’s driving?`, action: {type: 'schedule'}});
