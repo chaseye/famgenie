@@ -1,8 +1,8 @@
 /* POST /hooks/sms — Twilio calls this for every text sent to the family number.
- * A child's text can answer a check-in ("1" / "2") or ask for money ("PAY 40 Priya tutoring").
+ * A child's text can answer a check-in ("1" / "2", or words like "yes" / "need a ride") or ask for money ("PAY 40 Priya tutoring").
  * Everything else lands in the family inbox. Unknown numbers are never attached to a family. */
 import {db, newId, addSignal, loadFamily, allow, askerLabel} from '../../lib/server.js';
-import {twilioSignature, twiml, sendSms} from '../../lib/sms.js';
+import {twilioSignature, twiml, sendSms, checkinAnswer} from '../../lib/sms.js';
 import {createMoneyRequest} from '../../lib/kid.js';
 import {normPhone, parseMoneyText, guessRequest, fmtMoney} from '../../public/assets/shared.js';
 import {safeEqual} from '../../lib/server.js';
@@ -31,17 +31,20 @@ export async function onRequestPost({request, env}) {
     const kidRow = rows.find((r) => r.family_id === familyId && r.kind === 'kid');
     const kid = kidRow && family.kids.find((k) => k.id === kidRow.ref_id);
     if (kid) {
-      const ans = body.replace(/[^\d]/g, '');
+      const answer = checkinAnswer(body);
       const pending = await DB.prepare(`SELECT id FROM checkins WHERE family_id = ? AND kid_id = ? AND how = 'reply' AND used_at IS NULL AND expires_at > ? ORDER BY created_at DESC LIMIT 1`)
         .bind(familyId, kid.id, Date.now()).first();
-      if (pending && (ans === '1' || ans === '2') && body.length <= 4) {
+      if (pending && answer) {
+        const {ans} = answer;
+        // "Replied 1" for a digit; 'Replied "yes"' when they answered in words, so the parent sees what was actually said.
+        const replied = answer.said ? `Replied "${answer.said}"` : `Replied ${ans}`;
         await DB.prepare('UPDATE checkins SET used_at = ?, result = ? WHERE id = ?').bind(Date.now(), ans, pending.id).run();
         if (ans === '1') {
-          await addSignal(DB, familyId, {kidId: kid.id, text: 'Replied 1: made it', source: 'Text reply', confidence: 'self'});
+          await addSignal(DB, familyId, {kidId: kid.id, text: `${replied}: made it`, source: 'Text reply', confidence: 'self'});
           reply = 'Got it, thanks!';
         } else {
-          await addSignal(DB, familyId, {kidId: kid.id, text: 'Replied 2: needs a ride or help', source: 'Text reply', confidence: 'help'});
-          if (family.parent?.phone) { try { await sendSms(env, family.parent.phone, `${kid.name} replied 2: needs a ride or help. Call them now.`); } catch (e) { /* still logged */ } }
+          await addSignal(DB, familyId, {kidId: kid.id, text: `${replied}: needs a ride or help`, source: 'Text reply', confidence: 'help'});
+          if (family.parent?.phone) { try { await sendSms(env, family.parent.phone, `${kid.name} ${replied.toLowerCase()}: needs a ride or help. Call them now.`); } catch (e) { /* still logged */ } }
           reply = `Got it. ${askerLabel(family)} has been told right away.`;
         }
         continue;

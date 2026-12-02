@@ -176,10 +176,18 @@ try {
   const hook = await kidPhone(`/hooks/arrive/${maya.hookToken}`, {method: 'POST', json: {event: 'arrive', place: 'lincoln high'}});
   assert.equal(hook.status, 200);
 
+  // Check-in replies in words: "Yes!" counts as 1; "Need a ride" counts as 2 and texts the parent right away.
+  await parent('/api/checkins', {method: 'POST', json: {kidId: maya.id, how: 'reply', reason: 'the library'}});
+  assert.match((await sms(kidPhone, '+13125550142', 'Yes!')).text, /Got it, thanks/);
+  await parent('/api/checkins', {method: 'POST', json: {kidId: maya.id, how: 'reply', reason: 'the mall'}});
+  at = logs.length;
+  assert.match((await sms(kidPhone, '+13125550142', 'Need a ride')).text, /Mom has been told right away/);
+  await waitLog(/\[dev sms\] to=\+13125550100\nMaya replied "need a ride": needs a ride or help\. Call them now\./, at);
+
   // Parent sees it all.
   st = (await parent('/api/state')).j;
   const texts = st.signals.map((s) => s.text);
-  for (const t of ['At Lincoln High', 'Replied 1: made it', 'Arrived at Lincoln High', 'Check-in link sent']) assert.ok(texts.includes(t), `signal "${t}" missing: ${texts}`);
+  for (const t of ['At Lincoln High', 'Replied 1: made it', 'Arrived at Lincoln High', 'Check-in link sent', 'Replied "yes": made it', 'Replied "need a ride": needs a ride or help']) assert.ok(texts.includes(t), `signal "${t}" missing: ${texts}`);
   assert.equal(st.messages.filter((m) => m.dir === 'in').length, 3, 'unknown number is not stored');
   const reqs = st.money.filter((m) => m.kind === 'request');
   assert.equal(reqs.length, 2);
@@ -239,7 +247,10 @@ try {
     assert.equal(st.calendarStatus['ics:cal_school1'].ok, true);
     assert.equal(st.ai, 'claude');
 
+    // Maya has $40.00 paid this month; $100.00 more puts her at 93% of her $150.00 budget, so the brief says so.
+    assert.equal((await parent('/api/money', {method: 'POST', json: {op: 'record', kidId: maya.id, kind: 'payment', amount: '100', category: 'Clothes', payee: 'Winter coat'}})).status, 200);
     const br = (await parent('/api/brief')).j;
+    assert.ok(br.items.some((i) => i.kind === 'budget' && i.text === 'Maya has spent $140.00 of this month’s $150.00 budget ($10.00 left).'), JSON.stringify(br.items));
     assert.ok(br.items.some((i) => i.kind === 'late' && /Ava isn’t confirmed at Lincoln High room 204/.test(i.text)), JSON.stringify(br.items));
     assert.match(br.summary, /robotics/);
     assert.equal(aiCalls[0].key, 'test-key');

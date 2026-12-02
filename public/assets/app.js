@@ -491,7 +491,7 @@ function homeView() {
     <section><h2>Latest check-ins</h2><div class="list"><ul class="feed">${feed.map((s) => `<li><span class="mono">${fmtTime(s.at)}</span><span><b>${esc(kidById(s.kidId)?.name || '')}</b> · ${esc(s.text)}<span class="src">${esc(s.source)}</span></span></li>`).join('') || '<li class="empty" style="display:block">No activity yet.</li>'}</ul></div></section>`};
 }
 function briefItem(i) {
-  const tag = {help: 'warn', late: 'warn', conflict: 'warn', money: 'money', reply: 'info', mail: 'info', held: 'info'}[i.kind] || '';
+  const tag = {help: 'warn', late: 'warn', conflict: 'warn', money: 'money', budget: 'money', reply: 'info', mail: 'info', held: 'info'}[i.kind] || '';
   const k = i.action?.type === 'checkin' ? kidById(i.action.id) : null;
   const btn = {
     checkin: k && hasPhone(k) ? `<button class="primary" data-act="checkin" data-id="${i.action.id}">Check in</button>` : `<button data-act="logSeen" data-id="${i.action?.id}">Log</button>`,
@@ -501,6 +501,7 @@ function briefItem(i) {
     schedule: '<button data-act="scrollToday">See</button>',
     mail: `<button data-act="mailDone" data-id="${i.action?.id}">Done</button>`,
     kid: `<a class="btn" href="#kid-${i.action?.id}">Open</a>`,
+    money: '<a class="btn" href="#money">See</a>',
   }[i.action?.type] || '';
   return `<li><span class="tag ${tag}"></span><span>${esc(i.text)}</span>${btn}</li>`;
 }
