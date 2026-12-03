@@ -1,0 +1,200 @@
+{
+  "week": "2026-12-07",
+  "theme": "The people around your kids",
+  "goal": "Sign-ups from this week's Facebook posts and the parents' group draft, counted by their UTM tags (utm_source facebook / group, this week's utm_campaign).",
+  "why": "The run-up to winter break is when parents deal with the most outside people at once: sitters for holiday party nights, end-of-term payments to tutors and coaches, winter concerts and late rehearsals. Three shipping features on main fit that exactly: People profiles with one family inbox (role, which kids, phone, email), saved payment handles that open Venmo/PayPal/Cash App with the amount filled in (or Zelle details to copy) while FamGenie never holds or moves money, and reply-1 check-ins that work on any phone. Earlier weeks covered arrival check-ins, schedules, travel-day check-ins and gift-season money, so this rotates to the people side of the app. No results yet (nothing merged, no results.md), so this week sets the first comparable baseline per channel.",
+  "ads": [
+    {
+      "id": "people-inbox",
+      "layout": "phone",
+      "screen": "people",
+      "theme": "light",
+      "badge": "One family number",
+      "headline": "Every tutor and coach, **one** inbox",
+      "sub": "Teachers, coaches, sitters and parent groups text one family number. You choose who can reach you.",
+      "cta": "Start free",
+      "focus": "22%"
+    },
+    {
+      "id": "pay-saved",
+      "layout": "phone",
+      "screen": "pay",
+      "theme": "dark",
+      "focus": "72%",
+      "headline": "Pay the tutor **without the hunt**",
+      "sub": "Their Venmo or Zelle is saved. Approve your kid’s request, then pay in your own app. We never hold money.",
+      "cta": "Try the free plan"
+    },
+    {
+      "id": "reply-any-phone",
+      "layout": "phone",
+      "screen": "checkin-reply",
+      "theme": "light",
+      "focus": "94%",
+      "badge": "Works on any phone",
+      "headline": "“Made it?” Your kid replies **1**",
+      "sub": "A plain text check-in that works on basic phones too. They reply when they’re ready, you see it on Home.",
+      "cta": "Start free"
+    },
+    {
+      "id": "december-people",
+      "layout": "statement",
+      "theme": "dark",
+      "badge": "Free to start",
+      "formats": [
+        "story",
+        "square",
+        "portrait",
+        "landscape"
+      ],
+      "headline": "Your kids’ people, in **one place**",
+      "sub": "One inbox for tutors, coaches and sitters. Their pay details saved; you pay in your own apps.",
+      "cta": "Start free"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fb-people-inbox",
+      "channel": "facebook",
+      "when": "2026-12-07T12:15:00-06:00",
+      "ad": "people-inbox",
+      "text": "December is when the people around our kids multiply: the piano teacher moving lessons for the recital, the coach with a new practice time, the sitter for the work party, the class parent organizing teacher gifts.\n\nIn FamGenie, each of them gets a simple profile: their role, which of your kids they work with, phone and email. They all text one family number, and you choose who can reach you. Everyone else waits in Held until you say yes.\n\nOne place to look instead of five threads. Free to start: {link}"
+    },
+    {
+      "id": "ig-people-inbox",
+      "channel": "instagram",
+      "when": "2026-12-07T19:30:00-06:00",
+      "ad": "people-inbox",
+      "text": "Tutor, teacher, coach, sitter, the parent group. December brings all of them into your phone at once.\n\nFamGenie gives each one a profile (role, which kids, phone, email) and one family number they all text. You choose who can reach you; the rest wait in Held.\n\nFree plan, link in bio.\n\n#parenting #momlife #dadlife #familyorganization #busyparents #winterbreak"
+    },
+    {
+      "id": "li-founder-people",
+      "channel": "linkedin",
+      "when": "2026-12-08T12:00:00-06:00",
+      "ad": "december-people",
+      "text": "A lesson from building FamGenie, a family assistant for parents of kids aged 4 to 22.\n\nI started out thinking the hard part of family logistics was the calendar. Once I started building, it wasn't. It was the people: the tutor, the coach, the sitter, the teacher, the parent group. Each one lives in a different thread, has a different way of getting paid, and needs a different answer at a different time.\n\nSo the feature I'm proudest of this month is the least flashy one: a profile for each person around your kids. Role, which kids they work with, phone, email, and how to pay them (Venmo, Zelle, PayPal.me or Cash App). They text one family number, and parents choose who gets through.\n\nWhen a kid asks to pay their tutor and the parent approves, FamGenie opens the parent's own payment app with the amount filled in where the app allows, or shows the Zelle details to copy. The parent finishes the payment there and marks it paid. We made a deliberate choice that FamGenie never holds or moves money. It would have been a bigger product to build a wallet. It would also have been one more account for parents to trust with money, and they already have apps they trust.\n\nThe lesson: model the relationships first, and many features become small. Payments, the inbox and reminders all got simpler once a person was a real thing in the data instead of a phone number.\n\nIt's free to start if you want to look: {link}\n\n#buildinpublic #parenting #productdesign"
+    },
+    {
+      "id": "ig-pay-saved",
+      "channel": "instagram",
+      "when": "2026-12-09T12:15:00-06:00",
+      "ad": "pay-saved",
+      "text": "End-of-term tutor payment, the coach's last session, the sitter from Saturday. Do you remember who takes Venmo and who takes Zelle?\n\nIn FamGenie each person's Venmo, Zelle, PayPal.me or Cash App is saved on their profile. When you approve your kid's request, it opens your own app with the amount filled in where the app allows, or shows the Zelle details to copy. You pay there, mark it paid, and it counts toward that kid's month by category.\n\nFamGenie never holds or moves money. Free plan, link in bio.\n\n#parenting #familybudget #momlife #dadlife #busyparents #holidayseason"
+    },
+    {
+      "id": "fb-pay-saved",
+      "channel": "facebook",
+      "when": "2026-12-09T19:30:00-06:00",
+      "ad": "pay-saved",
+      "text": "End-of-term payments are here: the tutor, the coach's last sessions, the sitter from the holiday party. And every one of them takes a different app.\n\nWhat I do now: each person's Venmo, Zelle, PayPal.me or Cash App handle is saved on their profile in FamGenie. When my kid sends a request (say, for their tutor) and I approve it, FamGenie opens Venmo, PayPal or Cash App with the amount filled in where the app allows, or shows the Zelle details to copy. I finish the payment in my own app and mark it paid, and it counts toward that kid's month by category.\n\nFamGenie never holds or moves money. It just saves you the hunt for the handle.\n\nFree to start: {link:/#money}"
+    },
+    {
+      "id": "tiktok-people-tour",
+      "channel": "tiktok",
+      "when": "2026-12-10T19:00:00-06:00",
+      "ad": "december-people",
+      "video": "people-tour",
+      "text": "December = every tutor, coach, sitter and teacher in your phone at once. Here's how I keep them in one place and pay them in my own apps. FamGenie never holds or moves money. Free to start, link in bio. #parentsoftiktok #momtok #dadsoftiktok #winterbreak #familyorganization",
+      "script": [
+        "Use the rendered video \"people-tour\" (intro is the \"december-people\" statement ad).",
+        "0-2s HOOK (text on screen, voiceover): \"December, and every person around my kids is texting me at once.\"",
+        "2-6s Screen recording, Family > People list: tutor, coach, sitter, teacher. VO: \"Each one gets a profile: role, which kids, phone, email.\"",
+        "6-10s Tap into one person, scroll to \"How to pay them\". VO: \"Their Venmo, Zelle, PayPal.me or Cash App is saved right here.\"",
+        "10-16s Money tab, approve a kid's request, pay screen. VO: \"When I approve my kid's request, it opens my own app with the amount filled in, or shows the Zelle details. I pay there and mark it paid.\"",
+        "16-20s Inbox. VO: \"They all text one family number, and I choose who can reach me.\"",
+        "20-23s TAKEAWAY card: \"One place for the people around your kids. FamGenie never holds or moves money.\" End on logo, \"Free to start, link in bio.\"",
+        "Notes: sample family only, no real names or numbers on screen; speak to parents."
+      ]
+    },
+    {
+      "id": "fb-reply-any-phone",
+      "channel": "facebook",
+      "when": "2026-12-11T12:15:00-06:00",
+      "ad": "reply-any-phone",
+      "text": "Winter concert season means late rehearsals, and late rehearsals mean the 9 pm \"are you done yet?\" text.\n\nFamGenie can send a simple check-in instead: \"Made it? Reply 1 for yes, 2 if you need a ride or help.\" It's a plain text, so it works on any phone, including basic phones without apps. Your kid replies when they're ready, and the answer shows up on your home screen. A 2 tells you to grab the keys.\n\nNo app for them to install, nothing running in the background. Just a question and their answer.\n\nFree to start: {link}"
+    },
+    {
+      "id": "ig-reply-any-phone",
+      "channel": "instagram",
+      "when": "2026-12-11T19:30:00-06:00",
+      "ad": "reply-any-phone",
+      "text": "Concert night. Rehearsal runs late. Their phone is a basic one.\n\nFamGenie texts a simple check-in: \"Made it? Reply 1 for yes, 2 if you need a ride or help.\" Your kid replies, you see the answer. Works on any phone, no app needed on theirs.\n\nFree plan, link in bio.\n\n#winterconcert #parenting #momlife #dadlife #busyparents #bandparents"
+    },
+    {
+      "id": "tiktok-reply-any-phone",
+      "channel": "tiktok",
+      "when": "2026-12-12T12:00:00-06:00",
+      "ad": "reply-any-phone",
+      "video": "people-tour",
+      "text": "The late-rehearsal check-in that works on a basic phone: reply 1 or 2. Your kid answers, you see it. Free to start, link in bio. #parentsoftiktok #bandparents #momtok #dadsoftiktok",
+      "script": [
+        "Record from the real app (sample family), or cut the check-in segment from the \"people-tour\" video.",
+        "0-2s HOOK (text on screen): \"The 9 pm 'are you done yet?' text, but better.\"",
+        "2-6s Screen recording, Home > Check in > choose \"Reply by text\". VO: \"I send one simple text.\"",
+        "6-10s Show the message: \"Made it? Reply 1 for yes, 2 if you need a ride or help.\" VO: \"It works on any phone, even a basic one.\"",
+        "10-14s Show the reply landing on the home screen. VO: \"They reply when they're ready. A 2 means I grab the keys.\"",
+        "14-17s TAKEAWAY card: \"Reply 1 or 2. No app on their phone.\" End on logo, \"Free to start, link in bio.\"",
+        "Notes: speak to parents, not kids; don't show or mention location."
+      ]
+    },
+    {
+      "id": "group-people-december",
+      "channel": "group",
+      "when": "2026-12-13T19:30:00-06:00",
+      "where": "A local parents' Facebook group or the school PTO page. Ask the admin first whether a member's own app may be shared; post only with a yes, and follow any promo-day rules.",
+      "ad": "december-people",
+      "text": "Hi all, full disclosure up front: I made this, so please skip it if app posts aren't your thing (and I checked with the admins first).\n\nDecember is when I have the most people to keep straight: sitters for party nights, the tutor and coach to pay before break, rehearsal and concert pickups. I built FamGenie to help with exactly that.\n\n- Each tutor, teacher, coach or sitter gets a profile (role, which kids, phone, email) and they text one family number. You choose who can reach you.\n- Their Venmo, Zelle, PayPal.me or Cash App is saved on their profile. When you approve a payment, it opens your own app with the amount filled in where it can (or shows Zelle details). FamGenie never holds or moves money.\n- For late rehearsals: a \"Reply 1 for yes, 2 if you need a ride or help\" text that works on any phone, basic phones too.\n\nThere's a free plan. If you try it, I'd really like to hear what's missing for families like ours: {link}"
+    }
+  ],
+  "videos": [
+    {
+      "id": "people-tour",
+      "intro": "december-people",
+      "path": "/#family",
+      "steps": [
+        {
+          "wait": 800
+        },
+        {
+          "scroll": "h2:has-text('People')"
+        },
+        {
+          "scrollBy": -70
+        },
+        {
+          "wait": 1500
+        },
+        {
+          "click": ".item:has-text('Priya Shah')"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "scroll": "text=How to pay them"
+        },
+        {
+          "wait": 1800
+        },
+        {
+          "click": "#sheet [data-act=closeSheet]"
+        },
+        {
+          "wait": 600
+        },
+        {
+          "click": "#tabs a[href='#money']"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "click": "[data-act=pay]"
+        },
+        {
+          "wait": 2200
+        }
+      ]
+    }
+  ]
+}
