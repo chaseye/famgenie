@@ -122,6 +122,69 @@
             "wait": 400
           }
         ]
+      },
+      {
+        "name": "people",
+        "path": "/#family",
+        "steps": [
+          {
+            "scroll": "h2:has-text('People')"
+          },
+          {
+            "scrollBy": -70
+          },
+          {
+            "wait": 400
+          }
+        ]
+      },
+      {
+        "name": "contact",
+        "path": "/#family",
+        "steps": [
+          {
+            "click": ".item:has-text('Priya Shah')"
+          },
+          {
+            "wait": 600
+          },
+          {
+            "scroll": "text=How to pay them"
+          },
+          {
+            "wait": 500
+          }
+        ]
+      },
+      {
+        "name": "checkin-reply",
+        "path": "/#home",
+        "steps": [
+          {
+            "click": "[data-act=checkin]"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "[data-act=ciHow][data-how=reply]"
+          },
+          {
+            "wait": 500
+          }
+        ]
+      },
+      {
+        "name": "pay",
+        "path": "/#money",
+        "steps": [
+          {
+            "click": "[data-act=pay]"
+          },
+          {
+            "wait": 600
+          }
+        ]
       }
     ]
   }
