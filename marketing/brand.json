@@ -122,6 +122,54 @@
             "wait": 400
           }
         ]
+      },
+      {
+        "name": "calendar-sheet",
+        "path": "/#family",
+        "steps": [
+          {
+            "scroll": "#schedules"
+          },
+          {
+            "click": "#schedules [data-act=addCalendar]"
+          },
+          {
+            "wait": 700
+          }
+        ]
+      },
+      {
+        "name": "kid-week",
+        "path": "/#family",
+        "steps": [
+          {
+            "click": "a.item[href^='#kid-']:has-text('Leo')"
+          },
+          {
+            "wait": 700
+          },
+          {
+            "scroll": "h2:has-text('This week')"
+          },
+          {
+            "scrollBy": -70
+          },
+          {
+            "wait": 400
+          }
+        ]
+      },
+      {
+        "name": "brief-items",
+        "path": "/#home",
+        "steps": [
+          {
+            "scrollBy": 345
+          },
+          {
+            "wait": 500
+          }
+        ]
       }
     ]
   }
