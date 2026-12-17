@@ -122,6 +122,93 @@
             "wait": 400
           }
         ]
+      },
+      {
+        "name": "kid-page",
+        "path": "/#money",
+        "steps": [
+          {
+            "click": "[data-act=kidPage]"
+          },
+          {
+            "wait": 700
+          },
+          {
+            "fill": [
+              "[data-f=amount]",
+              "25"
+            ]
+          },
+          {
+            "press": "Tab"
+          },
+          {
+            "press": "Tab"
+          },
+          {
+            "press": "g"
+          },
+          {
+            "fill": [
+              "[data-f=note]",
+              "Gift exchange at Grandma's"
+            ]
+          },
+          {
+            "wait": 300
+          }
+        ]
+      },
+      {
+        "name": "kid-request",
+        "path": "/#money",
+        "steps": [
+          {
+            "click": "[data-act=kidPage]"
+          },
+          {
+            "wait": 700
+          },
+          {
+            "fill": [
+              "[data-f=amount]",
+              "25"
+            ]
+          },
+          {
+            "press": "Tab"
+          },
+          {
+            "press": "Tab"
+          },
+          {
+            "press": "g"
+          },
+          {
+            "fill": [
+              "[data-f=note]",
+              "Gift exchange at Grandma's"
+            ]
+          },
+          {
+            "wait": 300
+          },
+          {
+            "click": "[data-act=simAsk]"
+          },
+          {
+            "wait": 4000
+          },
+          {
+            "scroll": "h2:has-text('Needs your OK')"
+          },
+          {
+            "scrollBy": -70
+          },
+          {
+            "wait": 500
+          }
+        ]
       }
     ]
   }
