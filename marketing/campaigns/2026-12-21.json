@@ -1,0 +1,202 @@
+{
+  "week": "2026-12-21",
+  "theme": "Their own page, your OK",
+  "goal": "Sign-ups carrying this week's utm_campaign, compared by utm_source (facebook, instagram bio, linkedin, reddit, group), to see whether the kid page angle brings in parents of teens and college kids.",
+  "why": "Christmas week: teens are off school and college kids are home, and holiday money asks (gift exchanges, a movie with friends, a train ticket back to campus) arrive as scattered texts. One real feature has never led a week: the kid page, a private link each child saves to their home screen to check in or ask for money, which shows what's left of their monthly budget before they ask. The parent sees the request under Needs your OK with what's left after it, approves, and pays in their own app; FamGenie never holds or moves money. Earlier weeks led with arrival check-ins, holiday schedules, travel check-ins and drafted replies, the Held inbox and gift tally, the People inbox and saved pay handles, and calendar links plus the brief. No results yet (no results.md or posted.json; earlier growth PRs are unmerged), so this adds another comparable baseline. No posts on Dec 24 or 25.",
+  "ads": [
+    {
+      "id": "their-page",
+      "layout": "phone",
+      "screen": "kid-page",
+      "theme": "light",
+      "focus": "38%",
+      "headline": "They ask from **their own page**",
+      "sub": "A private link for each kid: check in or ask for money, with what's left of their budget right there.",
+      "cta": "Start free",
+      "formats": [
+        "story"
+      ]
+    },
+    {
+      "id": "your-ok",
+      "layout": "phone",
+      "screen": "kid-request",
+      "theme": "dark",
+      "focus": "20%",
+      "headline": "Holiday money asks, **your OK**",
+      "sub": "Each request shows what's left after it. Approve, then pay in your own Venmo, Zelle, PayPal or card app.",
+      "cta": "Try the free plan"
+    },
+    {
+      "id": "one-link",
+      "layout": "list",
+      "screen": "kid-page",
+      "theme": "dark",
+      "focus": "55%",
+      "headline": "One link. **Their page.**",
+      "bullets": [
+        "Text it once; they save it",
+        "They ask, with their budget shown",
+        "Nothing is paid until you OK it"
+      ],
+      "cta": "Start free",
+      "formats": [
+        "portrait",
+        "landscape"
+      ]
+    },
+    {
+      "id": "fewer-texts",
+      "layout": "statement",
+      "theme": "light",
+      "headline": "Fewer “did you see my text?” **moments**",
+      "sub": "Kids ask from their own page. You see every request in one place, with the budget next to it.",
+      "cta": "Start free"
+    }
+  ],
+  "videos": [
+    {
+      "id": "kid-page-tour",
+      "intro": "their-page",
+      "path": "/#money",
+      "steps": [
+        {
+          "wait": 1500
+        },
+        {
+          "click": "[data-act=kidPage]"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "fill": [
+            "[data-f=amount]",
+            "25"
+          ]
+        },
+        {
+          "press": "Tab"
+        },
+        {
+          "press": "Tab"
+        },
+        {
+          "press": "g"
+        },
+        {
+          "wait": 400
+        },
+        {
+          "fill": [
+            "[data-f=note]",
+            "Gift exchange at Grandma's"
+          ]
+        },
+        {
+          "wait": 1500
+        },
+        {
+          "click": "[data-act=simAsk]"
+        },
+        {
+          "wait": 2500
+        },
+        {
+          "scroll": "h2:has-text('Needs your OK')"
+        },
+        {
+          "scrollBy": -70
+        },
+        {
+          "wait": 3000
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "fb-holiday-asks",
+      "channel": "facebook",
+      "when": "2026-12-21T12:15:00-06:00",
+      "ad": "your-ok",
+      "text": "Christmas week, and the money texts have started: \"Can I get $25 for the gift exchange?\" \"Is it OK if I go to the movies?\" \"How much is left this month?\"\n\nIn FamGenie, each kid can ask from their own private page. They see what's left of their monthly budget before they ask. You see the request with what would be left after it, tap approve, and pay in your own Venmo, Zelle, PayPal or card app. FamGenie never holds or moves money.\n\nFree to start: {link}"
+    },
+    {
+      "id": "ig-their-page",
+      "channel": "instagram",
+      "when": "2026-12-21T19:30:00-06:00",
+      "ad": "their-page",
+      "text": "Their own page, your OK.\n\nFamGenie gives each kid a private link they save to their home screen. From it they can check in or ask for money, and they see what's left of their monthly budget first. Every request waits for you.\n\nFree to start. Link in bio.\n\n#parenting #teenparents #momlife #dadlife #holidaybreak #familylife #kidsandmoney"
+    },
+    {
+      "id": "linkedin-kid-page",
+      "channel": "linkedin",
+      "when": "2026-12-22T12:00:00-06:00",
+      "ad": "one-link",
+      "text": "A lesson from building FamGenie, a family assistant for parents of kids aged 4 to 22.\n\nI assumed kids would want an app. Most don't want another account, and parents don't want to manage one for them. So each kid gets a private link instead: the parent texts it once, the kid saves it to their home screen, and that page is where they check in or ask for money.\n\nTwo small choices mattered more than I expected:\n\n1. Show the kid their budget before they ask. \"Left this month: $75 of $150\" changes the request before it's sent.\n2. Show the parent what's left after the request. Approving becomes a quick yes or no instead of a back-and-forth.\n\nThe link is a random server-issued token stored hashed, and nothing gets paid inside the app: parents pay in their own Venmo, Zelle, PayPal or card app. Kids without a smartphone can text the family number instead, like \"PAY 40 Priya tutoring\".\n\nIf you're building for families: where have you found a plain link beats an app? {link}"
+    },
+    {
+      "id": "fb-one-link",
+      "channel": "facebook",
+      "when": "2026-12-22T19:30:00-06:00",
+      "ad": "one-link",
+      "text": "No new app for your kid to download, no account for them to forget.\n\nIn FamGenie you text each kid a private link once. They save it to their home screen, and that's their page: check in when they get somewhere, or ask for money with their monthly budget shown. Nothing is paid until you OK it, and you pay in your own app.\n\nNice timing with teens off school and college kids home for the break. Free plan: {link}"
+    },
+    {
+      "id": "ig-your-ok",
+      "channel": "instagram",
+      "when": "2026-12-23T12:15:00-06:00",
+      "ad": "your-ok",
+      "text": "\"Can I get $25 for the gift exchange at Grandma's?\"\n\nIn FamGenie it arrives under Needs your OK, with what's left of their budget after it. Approve, then pay in your own Venmo, Zelle, PayPal or card app. FamGenie keeps the tally and never touches the money.\n\nFree to start, link in bio.\n\n#parenting #teenparents #holidayseason #familybudget #momlife #dadlife"
+    },
+    {
+      "id": "tiktok-kid-page",
+      "channel": "tiktok",
+      "when": "2026-12-23T19:00:00-06:00",
+      "ad": "their-page",
+      "video": "kid-page-tour",
+      "text": "How my teen asks for holiday money without 6 texts: their own page, their budget on it, my OK. I pay in my own app. Free to start, link in bio. #parentsoftiktok #momtok #dadsoftiktok #teenparents #holidaybreak",
+      "script": [
+        "Use the rendered video \"kid-page-tour\" (sample family only).",
+        "0-2s HOOK (text on screen, voiceover): \"Holiday money texts, but calmer.\"",
+        "2-7s Screen recording of the kid's page (demo): \"Left this month: $75 of $150\", amount 25, Gifts, \"Gift exchange at Grandma's\". VO: \"My kid has their own private page. They see their budget before they ask.\"",
+        "7-12s Tap \"Send to Mom\", then the Money tab, Needs your OK. VO: \"It lands here with what's left after it. Approve or decline.\"",
+        "12-16s VO: \"Then I pay in my own Venmo or card app. FamGenie never touches the money.\"",
+        "16-19s TAKEAWAY card: \"Their page. Your OK.\" End on logo, \"Free to start, link in bio.\"",
+        "Notes: speak to parents, not kids; don't show or mention location."
+      ]
+    },
+    {
+      "id": "reddit-alphabeta",
+      "channel": "reddit",
+      "when": "2026-12-26T11:00:00-06:00",
+      "where": "r/alphaandbetausers (last used 11-16, outside the 4-week window; recent weeks used r/webdev, r/IMadeThis, r/SideProject). Read the sidebar and rules before posting, use any required flair, and reply to comments the same day.",
+      "ad": "one-link",
+      "title": "Looking for parents of teens to test a \"kid page\" instead of a kid app",
+      "text": "Disclosure: I made this. FamGenie is a web app for parents of kids aged 4 to 22: check-ins, one inbox for tutors and coaches, schedules, and kids' money requests that parents approve.\n\nThis post is about one piece I'd like testers for: the kid page. Instead of making a kid install an app, the parent texts them a private link once. They save it to their home screen and use it to check in or ask for money. The page shows what's left of their monthly budget before they ask; the parent sees the request with what's left after it, approves or declines, and pays in their own Venmo, Zelle, PayPal or card app. The app never holds or moves money.\n\nWhat I'd like to learn:\n- Would your teen or college kid actually use a saved link, or would they rather text?\n- Is showing the budget on the kid's side helpful or awkward?\n\nThere's a demo with a sample family (Money tab, \"Try a kid's request\") and a free plan: {link}"
+    },
+    {
+      "id": "fb-after-christmas",
+      "channel": "facebook",
+      "when": "2026-12-26T19:30:00-06:00",
+      "ad": "fewer-texts",
+      "text": "The day after Christmas: gift cards, a movie with cousins, a ride somewhere. The requests keep coming all break.\n\nWith FamGenie, kids ask from their own page and you see every request in one place, with the budget next to it. Approve the ones that make sense, decline the rest, and the tally keeps itself.\n\nFree to start: {link}"
+    },
+    {
+      "id": "ig-fewer-texts",
+      "channel": "instagram",
+      "when": "2026-12-27T10:00:00-06:00",
+      "ad": "one-link",
+      "text": "One link. Their page. Your OK.\n\nText each kid their private FamGenie link once. They check in or ask for money from it, with their budget shown. You approve and pay in your own app.\n\nFree to start, link in bio.\n\n#parenting #teenparents #collegeparents #familylife #winterbreak #momlife"
+    },
+    {
+      "id": "group-kid-page",
+      "channel": "group",
+      "when": "2026-12-27T19:30:00-06:00",
+      "where": "A local parents' Facebook group or the school PTO page. Ask the admin first whether a member may share an app they made; post only with a yes and follow any promo-day rules.",
+      "ad": "your-ok",
+      "text": "Hi all, full disclosure: I made the app I mention below, so skip this if app posts aren't your thing (I checked with the admins first).\n\nA break-week tip that helped us, app or not: agree a monthly amount with each teen before the holidays and tell them how much is left when they ask. The requests get smaller and the conversations get shorter.\n\nI built FamGenie, a family assistant for parents, partly around that:\n\n- Each kid gets a private page (a link you text once) where they ask for money and see what's left this month.\n- You see the request with what's left after it, approve or decline, and pay in your own Venmo, Zelle, PayPal or card app. The app never touches the money.\n- Kids without a smartphone can text instead.\n\nThere's a free plan. If you try it over break, I'd like to hear what's missing for families like ours: {link}"
+    }
+  ]
+}
