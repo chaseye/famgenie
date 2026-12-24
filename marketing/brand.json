@@ -122,6 +122,36 @@
             "wait": 400
           }
         ]
+      },
+      {
+        "name": "school-email",
+        "path": "/#home",
+        "steps": [
+          {
+            "scroll": "h2:has-text(\"From school email\")"
+          },
+          {
+            "scrollBy": 10
+          },
+          {
+            "wait": 400
+          }
+        ]
+      },
+      {
+        "name": "brief-driving",
+        "path": "/#home",
+        "steps": [
+          {
+            "scroll": ".genie li:has-text(\"driving\")"
+          },
+          {
+            "scrollBy": -62
+          },
+          {
+            "wait": 400
+          }
+        ]
       }
     ]
   }

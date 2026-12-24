@@ -1,0 +1,231 @@
+{
+  "week": "2026-12-28",
+  "theme": "Set the school week once",
+  "goal": "Sign-ups carrying this week's utm_campaign, compared by utm_source (facebook, instagram bio, linkedin, reddit, tiktok, group), to see whether a back-to-school routine angle (weekly activities, who's-driving overlaps, school-email to-dos) brings in parents of younger, busy multi-kid families.",
+  "why": "New Year's week, and most US schools restart around Jan 4-5: parents are rebuilding the weekly routine of school, practices, lessons and tutoring, and the first week back brings forms and notices. Several real features have never led a week: weekly activities in Schedules (e.g. Soccer, Tue & Thu 4:30-6), the brief's rule that flags two kids due in different places at the same time and asks who's driving (school days are left out as routine), school emails pulled in read-only from Gmail (field trips, forms, early dismissals) and turned into to-dos in the brief, and the optional late-alert text: one text if a child under 18 isn't confirmed 10 minutes after a scheduled activity starts, confirmed only by something the child or parent does (a check-in, a reply, the child's own phone automation). Earlier weeks led with arrival check-ins, holiday schedules and the late text in a holiday setting, the inbox and Held messages, the People inbox and pay handles, calendar links plus the morning brief, and the kid page with money approval. No results yet: there is no results.md or posted.json and all earlier growth PRs are unmerged, so this week adds another comparable baseline rather than building on measured wins. No posts on the morning of Jan 1.",
+  "ads": [
+    {
+      "id": "week-once",
+      "layout": "phone",
+      "screen": "schedules",
+      "theme": "light",
+      "focus": "8%",
+      "headline": "Set the school week **once**",
+      "sub": "Add each practice, lesson and tutor session once. Every day then shows who needs to be where.",
+      "cta": "Start free",
+      "formats": [
+        "story"
+      ]
+    },
+    {
+      "id": "whos-driving",
+      "layout": "phone",
+      "screen": "brief-driving",
+      "theme": "dark",
+      "focus": "0%",
+      "headline": "Two kids, two places. **Who's driving?**",
+      "sub": "Your brief flags overlaps in different places, in time to sort the ride.",
+      "cta": "Try the free plan"
+    },
+    {
+      "id": "school-email",
+      "layout": "phone",
+      "screen": "school-email",
+      "theme": "light",
+      "focus": "0%",
+      "headline": "School emails, **turned into to-dos**",
+      "sub": "Connect Gmail read-only. Field trips, forms and early dismissals show up as to-dos with a Done button.",
+      "cta": "Start free"
+    },
+    {
+      "id": "back-to-routine",
+      "layout": "list",
+      "screen": "schedules",
+      "theme": "dark",
+      "focus": "6%",
+      "headline": "Back to school, **back to routine**",
+      "bullets": [
+        "Set activities once",
+        "Who’s driving? Flagged",
+        "A text if they’re late"
+      ],
+      "cta": "Start free",
+      "formats": [
+        "portrait",
+        "landscape"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "weekly-activity-tour",
+      "intro": "week-once",
+      "path": "/#family",
+      "steps": [
+        {
+          "wait": 1200
+        },
+        {
+          "scroll": "#schedules"
+        },
+        {
+          "scrollBy": -70
+        },
+        {
+          "wait": 1800
+        },
+        {
+          "click": "#schedules [data-act=addActivity]"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "fill": [
+            "[data-f=title]",
+            "Basketball practice"
+          ]
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": ".kidpick label >> nth=0"
+        },
+        {
+          "wait": 600
+        },
+        {
+          "click": ".daypick label:has([data-day=\"1\"])"
+        },
+        {
+          "wait": 400
+        },
+        {
+          "click": ".daypick label:has([data-day=\"3\"])"
+        },
+        {
+          "wait": 600
+        },
+        {
+          "fill": [
+            "[data-f=start]",
+            "17:30"
+          ]
+        },
+        {
+          "wait": 400
+        },
+        {
+          "fill": [
+            "[data-f=end]",
+            "19:00"
+          ]
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "click": "[data-act=saveActivity]"
+        },
+        {
+          "wait": 800
+        },
+        {
+          "scroll": "#schedules"
+        },
+        {
+          "scrollBy": -70
+        },
+        {
+          "wait": 2500
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "fb-week-once",
+      "channel": "facebook",
+      "when": "2026-12-28T12:15:00-06:00",
+      "ad": "week-once",
+      "text": "School starts again next week, and the weekly puzzle comes back with it: practice Tuesdays and Thursdays, swim on Wednesdays, tutoring Thursday night.\n\nIn FamGenie you add each one once as a weekly activity (who, which days, what time, where). From then on, every day shows who needs to be where, and your brief points out anything that needs you.\n\nTen minutes this week saves re-checking the fridge calendar every afternoon. Free to start: {link}"
+    },
+    {
+      "id": "ig-week-once",
+      "channel": "instagram",
+      "when": "2026-12-28T19:30:00-06:00",
+      "ad": "week-once",
+      "text": "Set the school week once.\n\nBefore school starts back, add each kid's weekly activities to FamGenie: soccer Tue & Thu 4:30–6, swim Wednesdays, tutoring Thursday at 7. Every day then shows who needs to be where, without rebuilding the plan each morning.\n\nFree to start. Link in bio.\n\n#backtoschool #parenting #momlife #dadlife #familyschedule #newyear #busyparents"
+    },
+    {
+      "id": "linkedin-rules-first",
+      "channel": "linkedin",
+      "when": "2026-12-29T12:00:00-06:00",
+      "ad": "back-to-routine",
+      "text": "A lesson from building FamGenie, a family assistant for parents of kids aged 4 to 22.\n\nThe daily brief is the part people call \"AI\", but the AI doesn't decide anything in it. Plain rules decide what needs a parent; the AI only words it. Two of those rules taught me the most:\n\n1. Who's driving? If two kids are due in different places at roughly the same time today or tomorrow, the brief asks who's driving. My first version flagged school every weekday, which was useless: school is routine (bus, carpool). So school days are left out, and so are kids old enough to get themselves there.\n\n2. Late alerts. If a child under 18 isn't confirmed 10 minutes after a scheduled activity starts, the parent gets one text, once. \"Confirmed\" only comes from something someone does: the child checks in, replies, or their own phone automation fires. No covert tracking, and at 18 it stops.\n\nKeeping the decisions in rules makes the product predictable and testable, and it means phone numbers and locations never go to the AI.\n\nWith school restarting next week, this is the week families rebuild their routine, so it's the week I'm asking for feedback. Free plan: {link}"
+    },
+    {
+      "id": "tiktok-weekly-activity",
+      "channel": "tiktok",
+      "when": "2026-12-29T19:30:00-06:00",
+      "ad": "week-once",
+      "video": "weekly-activity-tour",
+      "text": "Back-to-school reset: I add each kid's weekly activities once and stop rebuilding the week every Sunday. Free to start, link in bio. #backtoschool #parentsoftiktok #momtok #dadsoftiktok #familyschedule",
+      "script": [
+        "Use the rendered video \"weekly-activity-tour\" (sample family only).",
+        "0-2s HOOK (text on screen, voiceover): \"Set the school week once.\"",
+        "2-6s Screen recording, Family tab, Schedules: Soccer practice, Swim lesson, School, Chemistry tutoring, each marked Weekly. VO: \"Every practice, lesson and tutor session, added once.\"",
+        "6-12s Tap \"+ Weekly activity\": type \"Basketball practice\", pick the kid, Mon and Wed, 5:30 to 7, Save. VO: \"Who, which days, what time. Done.\"",
+        "12-16s VO: \"Now every day shows who needs to be where, and if two kids need to be in different places at once, my brief asks who's driving.\"",
+        "16-19s TAKEAWAY card: \"Set it once. Stop re-planning every Sunday.\" End on logo, \"Free to start, link in bio.\"",
+        "Notes: speak to parents, not kids; don't show a map or say anything about location."
+      ]
+    },
+    {
+      "id": "fb-whos-driving",
+      "channel": "facebook",
+      "when": "2026-12-30T19:30:00-06:00",
+      "ad": "whos-driving",
+      "text": "Soccer at the park and swim at the Y, both at 4:30. You find out at 4:10.\n\nFamGenie compares your kids' activities for today and tomorrow. When two of them need to be in different places at the same time, your brief says so and asks who's driving, early enough to text a carpool parent or swap with your partner. School days are left out, since the bus and carpool are already routine.\n\nAdd your weekly activities before school starts back. Free to start: {link}"
+    },
+    {
+      "id": "ig-whos-driving",
+      "channel": "instagram",
+      "when": "2026-12-31T12:15:00-06:00",
+      "ad": "whos-driving",
+      "text": "Two kids, two places, same time. Who's driving?\n\nFamGenie checks your kids' weekly activities for today and tomorrow, and when two overlap in different places, your brief asks the question for you, while there's still time to sort the ride.\n\nOne small thing off the list for the new year. Free to start, link in bio.\n\n#backtoschool #carpool #momlife #dadlife #parenting #newyear #familylife"
+    },
+    {
+      "id": "reddit-showoff-saturday",
+      "channel": "reddit",
+      "when": "2027-01-02T11:00:00-06:00",
+      "where": "r/webdev, Showoff Saturday (Saturday only; last used 11-23, outside the 4-week window). I couldn't fetch the subreddit rules from here, so read the sidebar and Showoff Saturday rules by hand before posting, use any required flair, and reply to comments the same day.",
+      "ad": "back-to-routine",
+      "title": "Showoff Saturday: a family schedule app on a Cloudflare Worker + D1, plain JS, no build step",
+      "text": "Disclosure: I made this. FamGenie is a web app for parents: check-ins, one inbox for tutors and coaches, kids' money requests that parents approve, and schedules. This post is about the schedule part, since a lot of families rebuild their weekly routine when school starts back next week.\n\nHow it works under the hood:\n\n- Weekly activities are stored as rules ({kidIds, title, days: [0-6], start: \"16:30\", end: \"18:00\", placeId}) and expanded into dated events for a window in the family's time zone. Wall-clock to UTC goes through Intl.DateTimeFormat with a small correction loop, so 4:30pm stays 4:30pm across DST changes.\n- A \"who's driving?\" rule looks for two younger kids due in different places within about 45 minutes of each other today or tomorrow. School is skipped on purpose; flagging the bus every weekday was noise.\n- A Worker cron runs every 10 minutes. If a child under 18 isn't confirmed 10 minutes after an activity starts (confirmation only comes from the child checking in, replying, or their own phone automation), the parent gets one text. Dedupe is an INSERT OR IGNORE into an alerts table keyed by kid and start time, so retries never double-text.\n- The same shared.js runs in the browser and the Worker, so the Today view and the server alert agree. Rules decide what needs a parent; an LLM only words the brief, and no phone numbers or locations go to it.\n\nStack: one Cloudflare Worker serving static files and the API, D1 tables created in code on first use, no framework. There's a demo with a sample family (Family tab, Schedules) and a free plan: {link}\n\nHappy to hear how you'd handle the recurrence and time-zone parts differently."
+    },
+    {
+      "id": "ig-school-email",
+      "channel": "instagram",
+      "when": "2027-01-02T19:30:00-06:00",
+      "ad": "school-email",
+      "text": "The first week back brings the emails: a field trip form, a conference sign-up, an early dismissal.\n\nConnect Gmail read-only and FamGenie finds those school emails and puts them in your brief as to-dos, with a Done button. Disconnect any time.\n\nFree to start, link in bio.\n\n#backtoschool #parenting #momlife #dadlife #schoolmom #organizedmom"
+    },
+    {
+      "id": "group-school-week",
+      "channel": "group",
+      "when": "2027-01-03T12:30:00-06:00",
+      "where": "A local parents' Facebook group or the school PTO page. Ask the admin first whether a member may share an app they made; post only with a yes and follow any promo-day rules.",
+      "ad": "back-to-routine",
+      "text": "Hi all, full disclosure: I made the app I mention at the end, so skip this if app posts aren't your thing (I checked with the admins first).\n\nA back-to-school tip that works with or without any app: tonight, write each kid's weekly activities in one place (days, times, where), then look for any afternoon where two kids need to be in different places at once. Sorting those rides now beats finding out at 4pm on Tuesday.\n\nI built FamGenie, a family assistant for parents, around that same idea:\n\n- Add each weekly activity once; every day then shows who needs to be where.\n- When two kids overlap in different places today or tomorrow, the brief asks who's driving.\n- If you connect Gmail (read-only), school emails like field trip forms and early dismissals show up as to-dos.\n\nThere's a free plan. If you try it this week, I'd like to hear what's missing for families here: {link}"
+    },
+    {
+      "id": "fb-sunday-before",
+      "channel": "facebook",
+      "when": "2027-01-03T19:00:00-06:00",
+      "ad": "back-to-routine",
+      "text": "School tomorrow. Here's the 10-minute version of getting the week back on track in FamGenie:\n\n1. Add each kid's weekly activities once: who, which days, what time, where.\n2. Glance at tomorrow. If two kids need to be in different places at once, your brief asks who's driving.\n3. Turn on late alerts if you want them: if a child under 18 hasn't checked in 10 minutes after an activity starts, you get one text. A check-in is your kid's own tap or reply.\n\nFree to start: {link}"
+    }
+  ]
+}
