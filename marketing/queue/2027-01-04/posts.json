@@ -1,0 +1,122 @@
+{
+  "week": "2027-01-04",
+  "theme": "A money plan for the new year",
+  "app": "FamGenie",
+  "url": "https://famgenie.chase-51e.workers.dev",
+  "posts": [
+    {
+      "id": "fb-money-plan",
+      "channel": "facebook",
+      "when": "2027-01-04T12:15:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "A new-year money plan for the kids, set up once.\n\nIn FamGenie, open each kid's profile and set a monthly budget once: $40 for the 9-year-old, $150 for the teen, whatever fits your family. From then on, the Money tab shows each kid's month: what's been spent, what's left, and a bar that turns warm when they're close.\n\nWhen they ask for something, you see what would be left after it before you say yes. And when you pay, you pay in your own Venmo, PayPal, Cash App, Zelle, their card app or cash. FamGenie never holds or moves money. It just keeps the plan in one place.\n\nJanuary starts every kid at zero. Free to start: https://famgenie.chase-51e.workers.dev/?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-04-a-money-plan-for-the-new-year&utm_content=fb-money-plan",
+      "image": "ads/money-plan-portrait.jpg",
+      "publicImage": "/m/2027-01-04/money-plan-portrait.jpg"
+    },
+    {
+      "id": "ig-set-once",
+      "channel": "instagram",
+      "when": "2027-01-04T19:30:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "Set it once for the year.\n\nIn FamGenie, each kid gets a monthly budget in their profile. The Money tab then shows every kid's month at a glance: spent, left, and anything waiting for your OK.\n\nYou pay in your own apps. FamGenie never holds or moves money.\n\nFree to start. Link in bio.\n\n#newyear #familybudget #kidsandmoney #allowance #parenting #momlife #dadlife",
+      "image": "ads/set-once-portrait.jpg",
+      "publicImage": "/m/2027-01-04/set-once-portrait.jpg"
+    },
+    {
+      "id": "li-never-holds-money",
+      "channel": "linkedin",
+      "when": "2027-01-05T12:00:00-06:00",
+      "auto": false,
+      "skip": false,
+      "text": "A product decision in FamGenie, the family assistant I'm building for parents of kids aged 4 to 22, that I get asked about more than any other: why doesn't it hold the money?\n\nKids asking for money is one of the most common reasons a parent's phone buzzes. The obvious product is a wallet: load funds, kids spend, take a cut. I went the other way. FamGenie never holds or moves money.\n\nWhat it does instead:\n- Each kid has a monthly budget, set once in their profile.\n- A kid asks from their own private page, or by texting the family number something like \"PAY 40 Priya tutoring\". FamGenie guesses the payee and category from the words and the kid's contacts.\n- The parent gets a text, opens the request, and sees what would be left of the month's budget after it.\n- They approve and pay in the app they already use: Venmo, PayPal or Cash App with the amount filled in, Zelle details to copy, the kid's card app, or cash. Then they mark it paid and the kid gets a text.\n- A per-category tally shows where the month went.\n\nThe lesson: the hard part of kids' money in most families isn't moving it. Every parent already has three ways to do that. The hard part is the decision, and the context for it. Leaving payments to the apps families already trust also kept FamGenie out of a whole category of risk it has no business carrying.\n\nIf you're building for families: what did you deliberately not build?",
+      "image": null,
+      "publicImage": null
+    },
+    {
+      "id": "tt-money-tour",
+      "channel": "tiktok",
+      "when": "2027-01-05T19:00:00-06:00",
+      "auto": false,
+      "skip": false,
+      "script": [
+        "Video: money-tour (ad-maker render, real app with the sample family).",
+        "0-2s HOOK, text on screen over the Money tab: \"My kids' money plan for 2027 took 5 minutes.\"",
+        "2-6s Screen recording: open a kid's profile, type a monthly budget, save. Caption: \"Set once per kid.\"",
+        "6-11s Money tab: each kid's month, spent vs. left, with the bar. Caption: \"Every kid's month at a glance.\"",
+        "11-17s A request under Needs your OK, showing \"After this: ... left\". Caption: \"They ask from their page or by text. I see what's left before I say yes.\"",
+        "17-22s Tap Approve & pay, the pay-method choice (Venmo, PayPal, Cash App, Zelle, card app, cash). Caption: \"I pay in my own app. FamGenie never holds or moves money.\"",
+        "22-27s Scroll to Where it went by category. Caption: \"And I can see where it went.\"",
+        "27-30s End card: FamGenie, free to start, link in bio.",
+        "Takeaway (say it or caption it): pick each kid's monthly number once, then every ask is a quick yes or not this month."
+      ],
+      "text": "My new-year money plan for the kids: one budget each, every ask in one place, and I still pay in my own apps. Free to start, link in bio. #parentsoftiktok #momtok #dadsoftiktok #familybudget #newyear #kidsandmoney",
+      "image": "ads/money-plan-story.jpg",
+      "publicImage": null
+    },
+    {
+      "id": "fb-ask-then-ok",
+      "channel": "facebook",
+      "when": "2027-01-06T19:30:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "How a money ask works in our house now, start to finish.\n\n1. Our teen texts the family number: PAY 40 Priya tutoring. (Or asks from their own kid page, where they can see what's left of their month first.)\n2. I get a text. In FamGenie the request shows the amount, who it's for, the category it guessed (Tutoring), and what would be left of this month's budget after it.\n3. I approve and pay in my own app. Venmo, PayPal and Cash App open with the amount filled in; Zelle shows the details to copy; or it's their card app or cash. I mark it paid and they get a text.\n\nFamGenie never holds or moves money. It keeps the asks, the budget and the record together, so \"did I already pay the tutor?\" has an answer.\n\nFree to start: https://famgenie.chase-51e.workers.dev/?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-04-a-money-plan-for-the-new-year&utm_content=fb-ask-then-ok",
+      "image": "ads/ask-then-ok-portrait.jpg",
+      "publicImage": "/m/2027-01-04/ask-then-ok-portrait.jpg"
+    },
+    {
+      "id": "ig-ask-then-ok",
+      "channel": "instagram",
+      "when": "2027-01-07T12:15:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "\"PAY 40 Priya tutoring.\"\n\nThat text lands in FamGenie as a request with the month's budget next to it. You get a text, approve, and pay in your own Venmo, PayPal, Cash App, Zelle, card app or cash. Then they hear back.\n\nFamGenie keeps the record and never touches the money. Link in bio.\n\n#kidsandmoney #teenparents #familybudget #parenting #momlife #dadlife #newyear",
+      "image": "ads/ask-then-ok-portrait.jpg",
+      "publicImage": "/m/2027-01-04/ask-then-ok-portrait.jpg"
+    },
+    {
+      "id": "rd-imadethis-money",
+      "channel": "reddit",
+      "when": "2027-01-07T11:30:00-06:00",
+      "auto": false,
+      "skip": false,
+      "title": "I made a kids' money request flow for parents that never touches the money",
+      "where": "r/IMadeThis (the only sub open in the 4-week rotation: r/SideProject, r/alphaandbetausers and r/webdev were used 12-14, 12-21 and 12-28; r/IMadeThis was last used 12-02). I couldn't fetch the subreddit rules from here (the request was blocked), so read the sidebar and rules by hand before posting, use any required flair, keep links where the rules allow, and reply to comments the same day.",
+      "text": "Disclosure: I made this. FamGenie is a web app for parents of kids aged 4 to 22. It does a few things (check-ins, one inbox for tutors and coaches, schedules), but this post is about the money part, since a lot of families set budgets in January.\n\nThe decision I started from: FamGenie never holds or moves money. No wallet, no balance, no fees on payments. Parents already have Venmo, PayPal, Cash App, Zelle, a kid's card or cash. What they're missing is one place for the ask, the budget and the record.\n\nHow it works:\n- The parent sets a monthly budget per kid, once, in the kid's profile.\n- A kid asks from their own private page (no app or account; they see what's left this month first), or by texting the family number: PAY 40 Priya tutoring.\n- The text parser pulls the amount, then guesses the payee and category from the remaining words and the kid's contacts (\"tutor\" means Tutoring, \"uber\" or \"bus\" means Transport, a contact whose role is Coach means Lessons & coaching). It's simple keyword rules, not AI.\n- The parent gets a text, opens the request, and sees what would be left of the budget after it. They approve or decline.\n- To pay, Venmo, PayPal and Cash App open with the amount filled in, Zelle shows details to copy, or it's the kid's card app or cash. The parent marks it paid and the kid gets a text.\n- The Money tab shows each kid's month (spent vs. budget) and a \"Where it went\" list by category. It resets with the month.\n\nI'd like feedback on two things: is guessing the category from keywords helpful or annoying when it's wrong, and should allowances be logged automatically each month instead of recorded by hand like they are now?\n\nThere's a free plan, and I can drop the link in a comment if that's allowed here.",
+      "image": null,
+      "publicImage": null
+    },
+    {
+      "id": "fb-where-it-went",
+      "channel": "facebook",
+      "when": "2027-01-08T19:00:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "First week of January. A good time to answer one question: where did the kids' money actually go last year?\n\nMost of us couldn't say. It's spread across Venmo history, Zelle confirmations and a few \"can you put $20 on my card?\" texts.\n\nFamGenie gives every payment a category: Tutoring, Lessons & coaching, School fees, Activities, Food, Transport, Clothes, Gifts. The Money tab shows a \"Where it went\" list for the month, for each kid or everyone together, plus allowances and card top-ups you've added. You still pay in your own apps; FamGenie never holds or moves money.\n\nStart this month and by February you'll have your first real answer. Free to start: https://famgenie.chase-51e.workers.dev/?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-04-a-money-plan-for-the-new-year&utm_content=fb-where-it-went",
+      "image": "ads/where-it-went-portrait.jpg",
+      "publicImage": "/m/2027-01-04/where-it-went-portrait.jpg"
+    },
+    {
+      "id": "group-money-plan",
+      "channel": "group",
+      "when": "2027-01-09T12:30:00-06:00",
+      "auto": false,
+      "skip": false,
+      "where": "A local parents' Facebook group or the school PTO page. Message the admin first and ask whether a member may share an app they made; post only with a yes, and follow any promo-day rules.",
+      "text": "Hi all, full disclosure: I made the app I mention at the end, so skip this if app posts aren't your thing (I checked with the admins first).\n\nA new-year money tip that works with or without any app: pick one monthly number per kid for the extras (lunch money, rides, small activity costs) and tell them what it is. When they ask, say how much is left. In our house the asks got smaller and the conversations got shorter, and at the end of the month I could actually see where it went.\n\nI built FamGenie, a family assistant for parents, partly for this. You set each kid's monthly budget once. They ask from their own page or by text, you get a text and approve in the app, and you pay in your own Venmo, PayPal, Cash App, Zelle, their card app or cash. FamGenie never holds or moves money; it keeps the budget and a tally by category. There's a free plan: https://famgenie.chase-51e.workers.dev/?utm_source=group&utm_medium=community&utm_campaign=2027-01-04-a-money-plan-for-the-new-year&utm_content=group-money-plan\n\nHappy to answer questions here, and I'd love to hear how other families handle the money asks.",
+      "image": null,
+      "publicImage": null
+    },
+    {
+      "id": "ig-money-plan",
+      "channel": "instagram",
+      "when": "2027-01-10T19:30:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "Sunday night, first full week of January behind you.\n\nIf the kids' money plan is still \"we'll figure it out,\" here's the short version: one monthly budget per kid, every ask in one place, a tally that shows where it went. In FamGenie it takes a few minutes, and you keep paying in your own apps. FamGenie never holds or moves money.\n\nFree to start. Link in bio.\n\n#sundayreset #newyearnewplan #familybudget #kidsandmoney #parenting #momlife #dadlife",
+      "image": "ads/money-plan-portrait.jpg",
+      "publicImage": "/m/2027-01-04/money-plan-portrait.jpg"
+    }
+  ]
+}
